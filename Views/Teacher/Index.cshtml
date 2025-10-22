@@ -1,0 +1,35 @@
+﻿@model IEnumerable<WebApplication2.Models.TeacherDetailsViewModel>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h1> Teachers </h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th> Name</th>
+            <th> Email </th>
+            <th> Enrollment Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var Teacher in Model)
+        {
+            <tr>
+                <td>@Teacher.Name</td>
+                <td>@Teacher.Email</td>
+                <td>@Teacher.HireDate</td>
+                <td><button class="btn btn-primary mb-3" asp-area="" asp-controller="Teacher" asp-action="Details">Details</button> </td>
+            </tr>
+
+        }
+
+
+
+    </tbody>
+</table>
+
+<a class="btn btn-primary mb-3" asp-area="" asp-controller="Teacher" asp-action="Create">Add Teacher</a>

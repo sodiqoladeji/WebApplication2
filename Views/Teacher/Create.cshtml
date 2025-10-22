@@ -1,0 +1,32 @@
+﻿@model WebApplication2.Models.TeacherDetailsViewModel
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h1>Add Teacher</h1>
+
+<form method="post" action="Create" class="form">
+    <div class="mb-3">
+        <div asp-validation-summary="All" class="text-danger"></div>
+    </div>
+    <div>
+        <label for="Name">Name</label>
+        <input asp-for="Name" type="text" id="Name" name="Name" />
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+    <div>
+        <label for="Email">Email</label>
+        <input asp-for="Email" type="email" id="Email" name="Email" />
+        <span class="text-danger" asp-validation-for="Email"></span>
+    </div>
+    <div>
+        <label for="EnrollmentDate">Enrollment Date</label>
+        <input asp-for="HireDate" type="date" id="HireDate" name="HireDate" />
+        <span class="text-danger" asp-validation-for="HireDate"></span>
+    </div>
+    <div class="d-grid">
+        <button class="btn btn-primary mb-3" type="submit">Create</button>
+    </div>
+</form>
